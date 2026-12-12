@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#04051e" />
+    <title>Cruiser Reloaded</title>
+    <link rel="icon" href="./sprites/Drone2.png" />
+    <link rel="preload" href="./PressStart2P.ttf" as="font" crossorigin />
+    <link rel="preload" href="./launch.png" as="image" />
+    <script type="module" crossorigin src="./assets/index-BN17Zph_.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DhtSbt-H.css">
+  </head>
+  <body>
+    <main>
+      <div id="launch">
+        <h1 aria-label="Cruiser Reloaded"><canvas width="244" height="65" id="logo"></canvas></h1>
+        <div id="record"></div>
+        <nav></nav>
+      </div>
+      <div id="field" hidden>
+        <canvas width="1152" height="648" id="game" aria-label="Cruiser Reloaded flight"></canvas>
+        <div id="flightButtons"></div>
+        <div id="rotate">TURN SIDEWAYS FOR A WIDER VIEW</div>
+        <button id="burn" class="gold">BOOST</button>
+      </div>
+      <div id="tools"></div>
+      <section id="overlay" hidden></section>
+    </main>
+  </body>
+</html>

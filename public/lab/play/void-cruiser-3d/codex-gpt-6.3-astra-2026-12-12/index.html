@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Void Cruiser 3D</title>
+    <link rel="icon" href="data:," />
+    <style>
+      body {
+        margin: 0;
+        background: #060b17;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-DoMAWlZh.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D_cVoA72.css">
+  </head>
+  <body data-view="title">
+    <div id="sky"></div>
+    <canvas id="hud"></canvas>
+    <header>
+      <div id="record">
+        <svg viewBox="0 0 24 24">
+          <path d="M6 3h12v4q0 8-6 8T6 7zM6 5H2Q2 12 7 12M18 5h4q0 7-5 7M12 15v5m-5 1h10" /></svg
+        >Best<span id="best">000000</span>
+      </div>
+      <div class="tools">
+        <button id="audio" title="Mute (M)" aria-label="Toggle audio">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 9h4l5-5v16l-5-5H3Z" />
+            <path id="waves" d="M16 8q3 4 0 8m3-11q6 7 0 14" />
+            <path id="muted" d="m16 9 6 6m0-6-6 6" />
+          </svg>
+        </button>
+        <button id="full" title="Fullscreen (F)" aria-label="Fullscreen">
+          <svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg>
+        </button>
+      </div>
+    </header>
+    <main>
+      <h1><img alt="Void Cruiser 3D" src="./logo.svg" /></h1>
+      <div class="cta">
+        <button class="primary" id="go">
+          <svg viewBox="0 0 24 24"><path d="m2 4 8 8-8 8m10-16 8 8-8 8" /></svg>Launch Run <kbd>Enter</kbd>
+        </button>
+        <button class="guide" id="help">
+          <svg viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v15q6-2 10 1 4-3 10-1V5q-6-2-10 1v15" /></svg>Flight
+          guide
+        </button>
+      </div>
+    </main>
+    <footer>
+      <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Move</div>
+      <div>
+        <svg viewBox="0 0 24 24">
+          <rect x="5" y="2" width="14" height="20" rx="7" />
+          <path d="M5 10h14M12 2v8" />
+          <path d="M8 9V6l2-1v4Z" fill="white" />
+        </svg>
+        Aim &amp; fire
+      </div>
+      <div><kbd>Shift</kbd> Boost</div>
+      <div><kbd>Esc</kbd> Pause</div>
+    </footer>
+    <section id="overlay" hidden><article id="panel"></article></section>
+  </body>
+</html>
