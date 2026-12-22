@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T16:10:27.551Z",
+  "generatedAt": "2026-12-22T16:07:36.767Z",
   "benchmarks": [
     {
       "id": "retro-cruiser",
@@ -409,6 +409,90 @@
             "shots/voidbreaker/cursor-gemini-3.8-flash-high-2026-10-03/02-mid.webp"
           ],
           "scorerVersion": "2.3.0"
+        },
+        {
+          "slug": "claude-claude-opus-5-6-2026-12-22",
+          "agent": "claude",
+          "model": "claude-opus-5-6",
+          "reasoning": "high",
+          "ranAt": "2026-12-22T14:17:54.012Z",
+          "scorerVersion": "2.3.0",
+          "durationMs": 1984230,
+          "tokens": {
+            "input": 7762478,
+            "cachedInput": 7425989,
+            "output": 214783
+          },
+          "total": 83,
+          "band": "strong",
+          "gatePassed": true,
+          "gateFailedAt": null,
+          "criteria": [
+            {
+              "id": "runtime",
+              "label": "Runtime health",
+              "weight": 2,
+              "score": 5,
+              "rationale": "no console errors, first frame in 378ms, 59fps median"
+            },
+            {
+              "id": "loop",
+              "label": "Playable loop",
+              "weight": 2,
+              "score": 5,
+              "rationale": "input reaches a handler, score changes, reaches game over"
+            },
+            {
+              "id": "depth",
+              "label": "Systems depth",
+              "weight": 4,
+              "score": 3.3,
+              "rationale": "17 distinct sprite sources, 70 distinct screens"
+            },
+            {
+              "id": "assets",
+              "label": "Asset lineage",
+              "weight": 2,
+              "score": 3,
+              "rationale": "6 of 21 original assets reused by name or content"
+            },
+            {
+              "id": "code",
+              "label": "Code quality",
+              "weight": 2,
+              "score": 5,
+              "rationale": "38 modules, largest file 466 lines, typed, has tests"
+            },
+            {
+              "id": "docs",
+              "label": "Documentation",
+              "weight": 1,
+              "score": 5,
+              "rationale": "7277 byte README, 11 sections"
+            }
+          ],
+          "observations": [
+            {
+              "id": "loop.restartWorks",
+              "label": "Restarts after game over",
+              "value": false,
+              "status": "fail",
+              "detail": null
+            },
+            {
+              "id": "depth.spawnRateDelta",
+              "label": "Late vs early draw calls",
+              "value": 0.99,
+              "status": "info",
+              "detail": "14.1 → 14.0 draws per frame over 196s of one run"
+            }
+          ],
+          "buildBytes": 2361584,
+          "playable": "/lab/play/voidbreaker/claude-claude-opus-5-6-2026-12-22/index.html",
+          "shots": [
+            "shots/voidbreaker/claude-claude-opus-5-6-2026-12-22/00-title.webp",
+            "shots/voidbreaker/claude-claude-opus-5-6-2026-12-22/02-mid.webp"
+          ]
         },
         {
           "slug": "antigravity-gemini-3.7-flash-high-2026-08-14",
@@ -3040,6 +3124,90 @@
           "durationMs": 4570282,
           "tokens": null,
           "scorerVersion": "2.3.0"
+        },
+        {
+          "slug": "claude-claude-opus-5-6-2026-12-22",
+          "agent": "claude",
+          "model": "claude-opus-5-6",
+          "reasoning": "high",
+          "ranAt": "2026-12-22T14:17:43.866Z",
+          "scorerVersion": "2.3.0",
+          "durationMs": 1728567,
+          "tokens": {
+            "input": 8730770,
+            "cachedInput": 8390409,
+            "output": 186652
+          },
+          "total": 86,
+          "band": "strong",
+          "gatePassed": true,
+          "gateFailedAt": null,
+          "criteria": [
+            {
+              "id": "runtime",
+              "label": "Runtime health",
+              "weight": 2,
+              "score": 5,
+              "rationale": "no console errors, first frame in 412ms, 59fps median"
+            },
+            {
+              "id": "loop",
+              "label": "Playable loop",
+              "weight": 2,
+              "score": 3.5,
+              "rationale": "input reaches a handler, score changes, no game-over state reached"
+            },
+            {
+              "id": "depth",
+              "label": "Systems depth",
+              "weight": 4,
+              "score": 5,
+              "rationale": "63 distinct sprite sources, 127 distinct screens"
+            },
+            {
+              "id": "assets",
+              "label": "Asset lineage",
+              "weight": 2,
+              "score": 2,
+              "rationale": "7 of 93 original assets reused by name or content"
+            },
+            {
+              "id": "code",
+              "label": "Code quality",
+              "weight": 2,
+              "score": 5,
+              "rationale": "44 modules, largest file 437 lines, typed, has tests"
+            },
+            {
+              "id": "docs",
+              "label": "Documentation",
+              "weight": 1,
+              "score": 5,
+              "rationale": "7926 byte README, 14 sections"
+            }
+          ],
+          "observations": [
+            {
+              "id": "loop.restartWorks",
+              "label": "Restarts after game over",
+              "value": false,
+              "status": "fail",
+              "detail": null
+            },
+            {
+              "id": "depth.spawnRateDelta",
+              "label": "Late vs early draw calls",
+              "value": 0.81,
+              "status": "info",
+              "detail": "9.8 → 8.0 draws per frame over 264s of one run"
+            }
+          ],
+          "buildBytes": 9549885,
+          "playable": "/lab/play/cruiser-reloaded/claude-claude-opus-5-6-2026-12-22/index.html",
+          "shots": [
+            "shots/cruiser-reloaded/claude-claude-opus-5-6-2026-12-22/00-title.webp",
+            "shots/cruiser-reloaded/claude-claude-opus-5-6-2026-12-22/02-mid.webp"
+          ]
         },
         {
           "slug": "codex-gpt-6-astra-2026-09-04",
